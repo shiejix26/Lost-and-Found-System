@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Reset Password | CvSU Bacoor Lost & Found</title>
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+        <script defer src="app.js"></script>
+    </head>
+
+    <body class="auth-page">
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <a class="back-link" href="login.html">← Back to Log In</a>
+            </nav>
+        </header>
+
+        <main class="auth-wrap">
+            <section class="auth-card">
+                <img class="auth-logo" src="logo.png" alt="CvSU logo">
+                <span class="kicker">ACCOUNT HELP</span>
+                <h1>Reset your password</h1>
+                <p class="muted">Confirm your email and campus ID, then choose a new password.</p>
+                <form id="forgotForm" novalidate>
+                    <label for="fEmail">CvSU Email</label>
+                    <input id="fEmail" type="email" placeholder="name@cvsu.edu.ph" required>
+                    <label for="fId">Student / Personnel ID</label>
+                    <input id="fId" required>
+                    <label for="fPass">New Password</label>
+                    <input id="fPass" type="password" placeholder="At least 8 characters" required>
+                    <button class="btn primary full" type="submit">Update Password</button>
+                    <p class="form-message" id="forgotMessage" aria-live="polite"></p>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>

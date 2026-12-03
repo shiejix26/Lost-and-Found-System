@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="CvSU Lost and Found campus community portal">
+        <title>CvSU Lost & Found | Home</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+    </head>
+
+    <body>
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+                <div class="nav-links" id="navLinks">
+                    <a class="active" href="index.html">Home</a>
+                    <a href="browse.html">Browse Items</a>
+                    <a href="index.html#how">How It Works</a>
+                    <a href="index.html#about">About</a>
+                    <a href="faq.html">FAQs</a>
+                    <a class="nav-login" id="accountNav" href="login.html">Log In</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <span class="eyebrow">CVSU CAMPUS COMMUNITY</span>
+                        <h1>Lost something?<br><em>Let's find it together.</em></h1>
+                        <p>A campus platform that helps CvSU students and personnel report misplaced belongings, browse found items, and reconnect belongings with their rightful owners.</p>
+                        <div class="actions">
+                            <a class="btn primary" href="browse.html">⌕ &nbsp; Browse Items</a>
+                            <a class="btn outline" href="report.html">＋ &nbsp; Report an Item</a>
+                        </div>
+                        <div class="small-note">✓ &nbsp; For the CvSU community • Simple, organized, and accessible</div>
+                    </div>
+                    <div class="hero-art" aria-label="Lost and found box illustration">
+                        <div class="float f1">
+                            🎒
+                            <small>Bag</small>
+                        </div>
+                        <div class="float f2">
+                            🔑
+                            <small>Keys</small>
+                        </div>
+                        <div class="float f3">
+                            📱
+                            <small>Gadgets</small>
+                        </div>
+                        <div class="box-art">
+                            <div class="box-lid"></div>
+                            <div class="box-handle"></div>
+                            <div class="box-body">
+                                <strong>LOST<br>& FOUND</strong>
+                                <span>CVSU COMMUNITY</span>
+                            </div>
+                        </div>
+                        <div class="art-spark">✦</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="quick container">
+                <a class="quick-card" href="report.html">
+                    <span class="q-icon">↗</span>
+                    <span>
+                        <b>Report a Lost Item</b>
+                        <small>Tell the community what you misplaced.</small>
+                    </span>
+                    <strong>→</strong>
+                </a>
+                <a class="quick-card" href="report.html?type=found">
+                    <span class="q-icon yellow">＋</span>
+                    <span>
+                        <b>Report a Found Item</b>
+                        <small>Help return an item to its owner.</small>
+                    </span>
+                    <strong>→</strong>
+                </a>
+                <a class="quick-card" href="browse.html">
+                    <span class="q-icon pale">⌕</span>
+                    <span>
+                        <b>Browse Listings</b>
+                        <small>Search reported items on campus.</small>
+                    </span>
+                    <strong>→</strong>
+                </a>
+            </section>
+
+            <section class="section container" id="recent">
+                <div class="section-head">
+                    <div>
+                        <span class="kicker">CAMPUS UPDATES</span>
+                        <h2>Recently Reported Items</h2>
+                        <p>Explore the latest sample listings from the campus community.</p>
+                    </div>
+                    <a class="text-link" href="browse.html">View all items →</a>
+                </div>
+                <div class="item-grid" id="homeItems"></div>
+                <p class="helper center">Sample listings are shown for demonstration. Real listings will come from your connected database.</p>
+            </section>
+
+            <section class="how-section" id="how">
+                <div class="container section">
+                    <div class="section-head centered">
+                        <div>
+                            <span class="kicker">A SIMPLE PROCESS</span>
+                            <h2>How It Works</h2>
+                            <p>Follow these steps to report an item or find something that belongs to you.</p>
+                        </div>
+                    </div>
+                    <div class="steps">
+                        <article>
+                            <span class="step-no">01</span>
+                            <div class="step-icon">📝</div>
+                            <h3>Submit a Report</h3>
+                            <p>Log in and provide the item's name, description, date, location, and a photo if available.</p>
+                        </article>
+                        <article>
+                            <span class="step-no">02</span>
+                            <div class="step-icon">🔎</div>
+                            <h3>Search Listings</h3>
+                            <p>Browse reported items and use the search and filters to narrow down the results.</p>
+                        </article>
+                        <article>
+                            <span class="step-no">03</span>
+                            <div class="step-icon">🤝</div>
+                            <h3>Verify & Reclaim</h3>
+                            <p>Contact the authorized personnel and provide information to verify ownership before claiming.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container section" id="about">
+                <div class="about-panel">
+                    <img class="about-logo" src="logo.png" alt="CvSU logo">
+                    <div>
+                        <span class="kicker light">BUILT FOR THE CVSU COMMUNITY</span>
+                        <h2>Small help can make a big difference.</h2>
+                        <p>CvSU Lost & Found aims to make it easier for students and university personnel to report, search for, and recover misplaced belongings within the campus.</p>
+                    </div>
+                    <a class="btn white" href="faq.html">Learn More →</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-top">
+                <a class="brand footer-brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <p>Helping the CvSU community find what matters.</p>
+                <div class="footer-links">
+                    <a href="browse.html">Browse</a>
+                    <a href="report.html">Report an Item</a>
+                    <a href="faq.html">FAQs</a>
+                    <a href="faq.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">© 2026 CvSU Lost & Found • Student project prototype</div>
+            </div>
+        </footer>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+        <script src="app.js"></script>
+    </body>
+</html>

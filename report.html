@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Report an Item | CvSU Lost & Found</title>
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+        <script defer src="app.js"></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <a class="back-link" href="index.html">← Back to Home</a>
+            </nav>
+        </header>
+
+        <main class="auth-wrap report-wrap">
+            <section class="auth-card report-card">
+                <span class="kicker">HELP THE COMMUNITY</span>
+                <h1>Report an Item</h1>
+                <p class="muted">Provide accurate details so others can identify the item. Please do not include sensitive personal information in the public description.</p>
+                <div class="notice" id="reportLoginNotice">You need to <a href="login.html">log in</a> before submitting a report. Don't have an account? <a href="register.html">Create one here</a>.</div>
+                <form id="reportForm" novalidate>
+                    <label for="reportType">What are you reporting?</label>
+                    <select id="reportType" required>
+                        <option value="">Choose one</option>
+                        <option value="lost">I lost an item</option>
+                        <option value="found">I found an item</option>
+                    </select>
+                    <label for="itemName">Item Name</label>
+                    <input id="itemName" placeholder="e.g. Black wallet" required>
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="">Choose a category</option>
+                        <option>Personal belongings</option>
+                        <option>Gadgets & accessories</option>
+                        <option>School supplies</option>
+                        <option>Clothing</option>
+                        <option>Other</option>
+                    </select>
+                    <label for="location">Location on campus</label>
+                    <input id="location" placeholder="e.g. Library, Room 203" required>
+                    <label for="date">Date lost / found</label>
+                    <input id="date" type="date" required>
+                    <label for="description">Description</label>
+                    <textarea id="description" rows="4" placeholder="Describe identifying features, color, brand, or other useful details..." required></textarea>
+                    <label for="photo">Photo (optional)</label>
+                    <input id="photo" type="file" accept="image/*">
+                    <small class="field-help">Photo is resized and stored in this browser (prototype).</small>
+                    <label class="check terms">
+                        <input id="accurate" type="checkbox">
+                        I confirm that the information I provided is accurate.
+                    </label>
+                    <button class="btn primary full" type="submit">Submit Report</button>
+                    <p id="reportMessage" class="form-message" aria-live="polite"></p>
+                </form>
+            </section>
+        </main>
+    </body>
+</html>

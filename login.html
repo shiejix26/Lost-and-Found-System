@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Log In | CvSU Lost & Found</title>
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+        <script defer src="app.js"></script>
+    </head>
+
+    <body class="auth-page">
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <a class="back-link" href="index.html">⬅️ Back to Home</a>
+            </nav>
+        </header>
+
+        <main class="auth-wrap">
+            <section class="auth-card">
+                <img class="auth-logo" src="logo.png" alt="CvSU logo">
+                <span class="kicker">WELCOME BACK</span>
+                <h1>Log in to your account</h1>
+                <p class="muted">Use your registered CvSU account to manage reports and claims.</p>
+                <form id="loginForm" novalidate>
+                    <label for="email">CvSU Email Address</label>
+                    <input id="email" type="email" placeholder="name@cvsu.edu.ph" autocomplete="username" required>
+                    <small class="field-help">Use the institutional email address registered to your account.</small>
+                    <label for="password">Password</label>
+                    <div class="password-wrap">
+                        <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                        <button type="button" class="show-pass" data-target="password">Show</button>
+                    </div>
+                    <div class="form-row">
+                        <label class="check">
+                            <input type="checkbox" id="remember">
+                            Remember me on this device
+                        </label>
+                        <a href="forgot.html">Forgot password?</a>
+                    </div>
+                    <button class="btn primary full" type="submit">Log In</button>
+                    <p class="form-message" id="loginMessage" aria-live="polite"></p>
+                </form>
+                <div class="auth-switch">New to the system? <a href="register.html">Create an account</a></div>
+                <div class="security-note">🔒 Your account should only be used by its registered owner.</div>
+            </section>
+        </main>
+    </body>
+</html>

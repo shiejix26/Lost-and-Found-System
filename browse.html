@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Browse Items | CvSU Lost & Found</title>
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+        <script defer src="app.js"></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <div class="nav-links" id="navLinks">
+                    <a href="index.html">Home</a>
+                    <a class="active" href="browse.html">Browse Items</a>
+                    <a href="faq.html">FAQs</a>
+                    <a class="nav-login" id="accountNav" href="login.html">Log In</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="page-main">
+            <div class="container section">
+                <span class="kicker">CAMPUS LISTINGS</span>
+                <h1 class="page-title">Browse Lost & Found Items</h1>
+                <p class="muted">Search the listings below. Select an item to view its details and instructions.</p>
+                <div class="browse-tools">
+                    <input id="browseSearch" type="search" placeholder="Search by item name or location..." aria-label="Search items">
+                    <select id="statusFilter" aria-label="Filter by status">
+                        <option value="all">All statuses</option>
+                        <option value="lost">Lost items</option>
+                        <option value="found">Found items</option>
+                    </select>
+                    <select id="categoryFilter" aria-label="Filter by category">
+                        <option value="all">All categories</option>
+                        <option value="personal">Personal belongings</option>
+                        <option value="gadgets">Gadgets & accessories</option>
+                        <option value="school">School supplies</option>
+                    </select>
+                </div>
+                <div class="item-grid" id="browseItems"></div>
+                <p id="browseEmpty" class="empty" hidden>No matching items found. Try a different keyword or filter.</p>
+                <div class="callout">
+                    <b>Found something that belongs to you?</b>
+                    <p>Claims need further verification. You must state the item's condition and its private ownership markings, and you may be asked for more proof before release.</p>
+                    <a class="btn primary" href="report.html">Report an Item</a>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-bottom">
+                <div class="container">© 2026 CvSU Lost & Found • <a href="index.html">Home</a> • <a href="faq.html">FAQs</a></div>
+            </div>
+        </footer>
+    </body>
+</html>

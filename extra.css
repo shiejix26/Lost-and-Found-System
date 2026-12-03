@@ -1,0 +1,30 @@
+.modal{position:fixed;inset:0;background:rgba(16,40,26,.55);display:grid;place-items:center;z-index:100;padding:16px}
+.modal-box{background:#fff;border-radius:18px;padding:26px;width:min(520px,100%);max-height:90vh;overflow:auto;position:relative}
+.modal-x{position:absolute;top:10px;right:14px;border:0;background:none;font-size:28px;cursor:pointer}
+.modal-img,.thumb-img{width:100%;max-height:220px;object-fit:cover;border-radius:12px}
+.thumb-img{height:100%;max-height:none;position:absolute;inset:0;border-radius:0}
+.modal-emoji{font-size:54px}
+.modal-box textarea,.modal-box input{width:100%}
+.page-wrap{padding:36px 0 70px}
+.acct{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:12px 0 24px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg);font-size:11px;text-transform:uppercase;color:var(--muted)}
+.tiny{width:44px;height:44px;object-fit:cover;border-radius:8px;float:left;margin-right:8px}
+.mini{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:99px;padding:5px 11px;font-size:11px;font-weight:700;cursor:pointer;margin:2px 0}
+.mini.danger{border-color:#c0392b;color:#c0392b}
+.st{padding:3px 10px;border-radius:99px;font-size:11px;font-weight:700;background:#eee}
+.st-pending{background:#fff3cd}.st-active,.st-approved{background:#d4edda}.st-returned{background:#d6e9f8}.st-rejected{background:#f8d7da}
+.tabs{display:flex;gap:8px;margin:18px 0;flex-wrap:wrap}
+.tabs button{border:1px solid var(--line);background:#fff;padding:9px 18px;border-radius:99px;font-weight:700;cursor:pointer}
+.tabs .on{background:var(--green);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:22px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:28px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
+.bar{display:grid;grid-template-columns:180px 1fr 30px;align-items:center;gap:10px;margin:6px 0;font-size:13px}
+.bar i{display:block;height:12px;background:var(--green);border-radius:6px}
+.brand-logo{width:46px;height:46px;object-fit:contain;flex-shrink:0}
+.auth-logo{width:78px;height:78px;object-fit:contain;display:block;margin:0 auto 10px}
+.about-logo{width:90px;height:90px;object-fit:contain;background:#fff;border-radius:50%;padding:6px}
+.warn-bar{background:#fff3cd;color:#664d03;padding:9px 16px;font-size:13px;text-align:center}

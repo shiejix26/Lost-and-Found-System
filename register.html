@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Create Account | CvSU Lost & Found</title>
+        <link rel="icon" href="logo.png">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="extra.css">
+        <script defer src="app.js"></script>
+    </head>
+
+    <body class="auth-page">
+        <header class="site-header">
+            <nav class="navbar container">
+                <a class="brand" href="index.html">
+                    <img class="brand-logo" src="logo.png" alt="CvSU logo">
+                    <span>
+                        <b>Lost <i>&</i> Found</b>
+                        <small>CvSU Bacoor City Campus</small>
+                    </span>
+                </a>
+                <a class="back-link" href="index.html">← Back to Home</a>
+            </nav>
+        </header>
+
+        <main class="auth-wrap">
+            <section class="auth-card register-card">
+                <img class="auth-logo" src="logo.png" alt="CvSU logo">
+                <span class="kicker">JOIN THE CAMPUS COMMUNITY</span>
+                <h1>Create your account</h1>
+                <p class="muted">Register with your official CvSU institutional email to get started.</p>
+                <div class="notice"><strong>Who can register?</strong><br>Students and authorized university personnel with a CvSU email address ending in <b>@cvsu.edu.ph</b>.</div>
+                <form id="registerForm" novalidate>
+                    <label for="fullName">Full Name</label>
+                    <input id="fullName" type="text" placeholder="Enter your complete name" autocomplete="name" required>
+                    <label for="regEmail">CvSU Email Address</label>
+                    <input id="regEmail" type="email" placeholder="name@cvsu.edu.ph" autocomplete="email" required>
+                    <small class="field-help">Only @cvsu.edu.ph addresses are accepted.</small>
+                    <label for="campusId">Student / Personnel ID</label>
+                    <input id="campusId" type="text" placeholder="Enter your university ID" required>
+                    <label for="regPassword">Create Password</label>
+                    <div class="password-wrap">
+                        <input id="regPassword" type="password" placeholder="At least 8 characters" autocomplete="new-password" required>
+                        <button type="button" class="show-pass" data-target="regPassword">Show</button>
+                    </div>
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="password-wrap">
+                        <input id="confirmPassword" type="password" placeholder="Re-enter your password" autocomplete="new-password" required>
+                        <button type="button" class="show-pass" data-target="confirmPassword">Show</button>
+                    </div>
+                    <label class="check terms">
+                        <input type="checkbox" id="terms">
+                        I agree to use this system responsibly and provide accurate information.
+                    </label>
+                    <button class="btn primary full" type="submit">Create Account</button>
+                    <p class="form-message" id="registerMessage" aria-live="polite"></p>
+                </form>
+                <div class="auth-switch">Already have an account? <a href="login.html">Log in</a></div>
+                <div class="security-note">Note: This prototype checks the email domain only. Production use needs server-side validation and email verification.</div>
+            </section>
+        </main>
+    </body>
+</html>
