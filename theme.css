@@ -1,0 +1,1380 @@
+
+/* ==================================================
+   CvSU LOST & FOUND
+   Visual Theme - Loads after style.css
+================================================== */
+
+
+/* ==================================================
+   1. ROOT VARIABLES
+================================================== */
+
+:root {
+    --green: #14663a;
+    --dark: #0b3d22;
+    --mint: #e8f5ec;
+    --gold: #f5c542;
+    --gold2: #e9a914;
+    --cream: #fffaf0;
+    --ink: #1c2b22;
+    --muted: #64746a;
+    --line: #e3ece5;
+
+    --r: 20px;
+
+    --sh1: 0 2px 10px rgba(11, 61, 34, .06);
+    --sh2: 0 18px 44px rgba(11, 61, 34, .14);
+
+    --grad: linear-gradient(135deg, #1c7f48, #0b3d22);
+}
+
+
+/* ==================================================
+   2. GLOBAL STYLES
+================================================== */
+
+body {
+    font-size: 16px;
+    background: #fcfdfc;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "DM Sans", Arial, sans-serif;
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--dark);
+}
+
+
+/* ==================================================
+   3. HEADER AND NAVIGATION
+================================================== */
+
+.site-header {
+    background: rgba(255, 255, 255, .82);
+    backdrop-filter: saturate(180%) blur(16px);
+    transition: .3s;
+}
+
+.site-header.scrolled {
+    box-shadow: 0 8px 30px rgba(11, 61, 34, .1);
+}
+
+.site-header::before {
+    content: "";
+    display: block;
+    height: 4px;
+    background: linear-gradient(90deg, var(--dark), var(--green), var(--gold));
+}
+
+.navbar {
+    height: 74px;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .18));
+}
+
+.brand b {
+    font-size: 20px;
+}
+
+.brand small {
+    font-size: 11px;
+    letter-spacing: .3px;
+}
+
+.nav-links > a {
+    font-size: 14px;
+    position: relative;
+    padding: 6px 0;
+}
+
+.nav-links > a:not(.nav-login)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    height: 2px;
+    width: 0;
+    background: var(--gold2);
+    transition: .25s;
+}
+
+.nav-links > a:hover::after,
+.nav-links > a.active::after {
+    width: 100%;
+}
+
+.nav-links .nav-login {
+    background: var(--grad);
+    padding: 11px 22px;
+    box-shadow: 0 8px 18px rgba(20, 102, 58, .3);
+    font-size: 14px;
+    transition: .25s;
+}
+
+.nav-links .nav-login:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(20, 102, 58, .38);
+}
+
+.back-link {
+    font-size: 14px;
+    padding: 9px 16px;
+    border-radius: 99px;
+    background: var(--mint);
+}
+
+.back-link:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+
+/* ==================================================
+   4. BUTTONS
+================================================== */
+
+.btn {
+    min-height: 52px;
+    padding: 0 28px;
+    border-radius: 14px;
+    font-size: 15px;
+    letter-spacing: .2px;
+}
+
+.primary {
+    background: var(--grad);
+    box-shadow: 0 10px 22px rgba(20, 102, 58, .32);
+}
+
+.primary:hover {
+    background: var(--grad);
+    filter: brightness(1.1);
+    box-shadow: 0 14px 28px rgba(20, 102, 58, .4);
+}
+
+.outline {
+    border: 2px solid var(--green);
+    background: #fff;
+}
+
+.outline:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+.white {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .2);
+}
+
+.white:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ==================================================
+   5. HERO SECTION
+================================================== */
+
+.hero {
+    background:
+        radial-gradient(900px 500px at 85% 10%, #d9efe0, transparent 60%),
+        radial-gradient(600px 400px at 0% 100%, #fff3cf, transparent 60%),
+        linear-gradient(120deg, #f2faf4, #fbfdf8);
+}
+
+.hero::before,
+.hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hero::before {
+    width: 420px;
+    height: 420px;
+    right: -120px;
+    top: -140px;
+    border: 60px solid rgba(20, 102, 58, .06);
+}
+
+.hero::after {
+    width: 260px;
+    height: 260px;
+    left: -90px;
+    bottom: -110px;
+    background: rgba(245, 197, 66, .18);
+}
+
+.hero-grid {
+    min-height: 560px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    font-size: 12px;
+    padding: 10px 18px;
+    border-color: #cfe5d5;
+    box-shadow: var(--sh1);
+}
+
+.eyebrow::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #2ecc71;
+    margin-right: 9px;
+    animation: pulse 2s infinite;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5.6vw, 70px);
+    letter-spacing: -3px;
+    line-height: 1.04;
+}
+
+.hero h1 em {
+    background: linear-gradient(90deg, #1c7f48, #c99208);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-copy > p {
+    font-size: 17px;
+    max-width: 540px;
+    line-height: 1.75;
+}
+
+.small-note {
+    font-size: 13px;
+    color: #5d6e63;
+}
+
+.hero-art {
+    height: 430px;
+}
+
+.hero-art::before {
+    content: "";
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #fff, #dff0e3);
+    box-shadow: inset 0 0 0 14px rgba(255, 255, 255, .7), var(--sh2);
+}
+
+.box-art {
+    transform: scale(1.28);
+    animation: bob 5s ease-in-out infinite;
+}
+
+.float {
+    border-radius: 16px;
+    font-size: 28px;
+    padding: 14px 18px;
+    animation: bob 4s ease-in-out infinite;
+}
+
+.float small {
+    font-size: 12px;
+}
+
+.f2 {
+    animation-delay: -1.3s;
+}
+
+.f3 {
+    animation-delay: -2.4s;
+}
+
+.f1 {
+    top: 50px;
+    right: 20px;
+}
+
+.f2 {
+    right: -8px;
+    bottom: 70px;
+}
+
+.f3 {
+    left: -6px;
+    bottom: 95px;
+}
+
+.art-spark {
+    font-size: 38px;
+    animation: spin 8s linear infinite;
+}
+
+
+/* ==================================================
+   6. QUICK ACCESS CARDS
+================================================== */
+
+.quick {
+    margin-top: -46px;
+    position: relative;
+    z-index: 5;
+    gap: 18px;
+}
+
+.quick-card {
+    background: #fff;
+    padding: 22px;
+    border-radius: var(--r);
+    box-shadow: var(--sh2);
+    border: 1px solid #fff;
+    gap: 16px;
+}
+
+.quick-card:hover {
+    transform: translateY(-6px);
+}
+
+.q-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    font-size: 26px;
+    background: var(--mint);
+}
+
+.quick-card b {
+    font-size: 16px;
+}
+
+.quick-card small {
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.quick-card > strong {
+    transition: .2s;
+    font-size: 22px;
+}
+
+.quick-card:hover > strong {
+    transform: translateX(5px);
+}
+
+
+/* ==================================================
+   7. STATISTICS STRIP
+================================================== */
+
+.stats-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    padding: 70px 0 0;
+}
+
+.stat-tile {
+    text-align: center;
+    padding: 26px 14px;
+    border-radius: var(--r);
+    background: var(--cream);
+    border: 1px solid #f1e6c5;
+}
+
+.stat-tile b {
+    display: block;
+    font-size: 44px;
+    line-height: 1;
+    color: var(--dark);
+    letter-spacing: -2px;
+}
+
+.stat-tile span {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #7b6a2d;
+}
+
+
+/* ==================================================
+   8. GENERAL SECTIONS
+================================================== */
+
+.section {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.kicker {
+    font-size: 12px;
+    letter-spacing: 2.4px;
+    color: var(--gold2);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kicker::before {
+    content: "";
+    width: 26px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--gold2);
+}
+
+.light::before {
+    background: #f7d975;
+}
+
+.section-head h2 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+}
+
+.section-head p {
+    font-size: 15px;
+}
+
+.text-link {
+    font-size: 14px;
+    padding: 10px 18px;
+    border-radius: 99px;
+    background: var(--mint);
+}
+
+.text-link:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+
+/* ==================================================
+   9. ITEM CARDS
+================================================== */
+
+.item-grid {
+    gap: 24px;
+}
+
+.item-card {
+    border-radius: var(--r);
+    border: 1px solid var(--line);
+    box-shadow: var(--sh1);
+    animation: fadeUp .5s both;
+}
+
+.item-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sh2);
+}
+
+.item-thumb {
+    height: 210px;
+    font-size: 78px;
+    overflow: hidden;
+}
+
+.item-thumb > span {
+    transition: .4s;
+}
+
+.item-card:hover .item-thumb > span {
+    transform: scale(1.18) rotate(-6deg);
+}
+
+.thumb-img {
+    transition: .5s;
+}
+
+.item-card:hover .thumb-img {
+    transform: scale(1.08);
+}
+
+.pill {
+    font-size: 11px;
+    padding: 7px 14px;
+    z-index: 2;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .12);
+    letter-spacing: .8px;
+}
+
+.pill.lost {
+    background: #ffe9bf;
+    color: #8a5a00;
+}
+
+.pill.found {
+    background: #d3f0dc;
+    color: #0f5a2f;
+}
+
+.item-content {
+    padding: 20px;
+}
+
+.item-content small {
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    color: var(--gold2);
+}
+
+.item-content h3 {
+    font-size: 20px;
+    margin: 8px 0 10px;
+}
+
+.item-content p {
+    font-size: 14px;
+}
+
+.item-content button {
+    font-size: 14px;
+    padding-top: 15px;
+    transition: .2s;
+}
+
+.item-content button:hover {
+    padding-left: 6px;
+}
+
+.helper {
+    font-size: 12px;
+}
+
+.item-card:nth-child(2) {
+    animation-delay: .08s;
+}
+
+.item-card:nth-child(3) {
+    animation-delay: .16s;
+}
+
+
+/* ==================================================
+   10. HOW IT WORKS SECTION
+================================================== */
+
+.how-section {
+    background: linear-gradient(180deg, #f2f9f4, #fff);
+}
+
+.steps {
+    gap: 26px;
+    counter-reset: s;
+}
+
+.steps article {
+    border-radius: 24px;
+    padding: 40px 28px;
+    box-shadow: var(--sh1);
+    transition: .3s;
+    border: 1px solid var(--line);
+}
+
+.steps article:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sh2);
+}
+
+.steps article::after {
+    content: "";
+    position: absolute;
+    top: 70px;
+    right: -26px;
+    width: 26px;
+    border-top: 3px dotted #b7d3be;
+}
+
+.steps article:last-child::after {
+    display: none;
+}
+
+.step-no {
+    font-size: 56px;
+    color: #edf3ee;
+    top: 6px;
+    right: 18px;
+    letter-spacing: -2px;
+}
+
+.step-icon {
+    width: 78px;
+    height: 78px;
+    border-radius: 24px;
+    font-size: 34px;
+    background: linear-gradient(135deg, var(--mint), #fff3cf);
+    box-shadow: var(--sh1);
+}
+
+.steps h3 {
+    font-size: 19px;
+}
+
+.steps p {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--muted);
+}
+
+
+/* ==================================================
+   11. FEATURES SECTION
+================================================== */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.feature {
+    padding: 28px 24px;
+    border-radius: var(--r);
+    background: #fff;
+    border: 1px solid var(--line);
+    transition: .3s;
+}
+
+.feature:hover {
+    background: var(--grad);
+    color: #fff;
+    transform: translateY(-6px);
+    box-shadow: var(--sh2);
+}
+
+.feature:hover p {
+    color: #d5e8da;
+}
+
+.feature .fi {
+    width: 54px;
+    height: 54px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 26px;
+    background: var(--cream);
+    margin-bottom: 16px;
+}
+
+.feature h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.feature p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+
+/* ==================================================
+   12. ABOUT SECTION
+================================================== */
+
+.about-panel {
+    border-radius: 28px;
+    padding: 48px;
+    background:
+        radial-gradient(500px 300px at 100% 0, rgba(245, 197, 66, .28), transparent 60%),
+        var(--grad);
+    box-shadow: var(--sh2);
+}
+
+.about-logo {
+    width: 110px;
+    height: 110px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3);
+}
+
+.about-panel h2 {
+    font-size: 34px;
+    letter-spacing: -1px;
+}
+
+.about-panel p {
+    font-size: 15px;
+}
+
+
+/* ==================================================
+   13. FOOTER
+================================================== */
+
+.footer {
+    background: linear-gradient(180deg, #0e4528, #082b18);
+    margin-top: 20px;
+}
+
+.footer-top {
+    min-height: 150px;
+}
+
+.footer-top > p {
+    font-size: 14px;
+}
+
+.footer-links a,
+.footer-bottom a {
+    font-size: 14px;
+}
+
+.footer-bottom {
+    font-size: 13px;
+}
+
+
+/* ==================================================
+   14. INNER PAGES
+================================================== */
+
+.page-main {
+    background: linear-gradient(180deg, #f2f9f4 0, #fff 280px);
+}
+
+.page-title {
+    font-size: 48px;
+    letter-spacing: -2px;
+}
+
+.muted {
+    font-size: 15px;
+}
+
+.browse-tools {
+    background: #fff;
+    padding: 14px;
+    border-radius: 18px;
+    box-shadow: var(--sh2);
+    border: 1px solid var(--line);
+}
+
+.browse-tools input,
+.browse-tools select {
+    padding: 15px 16px;
+    font-size: 15px;
+    border-radius: 12px;
+    background: #f6faf7;
+    border-color: transparent;
+    outline: none;
+    transition: .2s;
+}
+
+.browse-tools input:focus,
+.browse-tools select:focus {
+    background: #fff;
+    border-color: var(--green);
+    box-shadow: 0 0 0 4px rgba(20, 102, 58, .12);
+}
+
+.callout {
+    border-radius: 24px;
+    padding: 32px;
+    background: linear-gradient(120deg, #fff7de, #eef8f0);
+    border: 1px solid #f1e6c5;
+}
+
+.callout b {
+    font-size: 20px;
+}
+
+.callout p {
+    font-size: 15px;
+}
+
+.empty {
+    font-size: 16px;
+}
+
+
+/* ==================================================
+   15. FAQ SECTION
+================================================== */
+
+.faq-list details {
+    border-radius: 16px;
+    padding: 20px 24px;
+    box-shadow: var(--sh1);
+    transition: .25s;
+}
+
+.faq-list details[open] {
+    border-color: var(--green);
+    box-shadow: var(--sh2);
+}
+
+.faq-list summary {
+    font-size: 16px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+
+.faq-list summary::after {
+    content: "+";
+    font-size: 24px;
+    line-height: 1;
+    color: var(--gold2);
+    transition: .25s;
+}
+
+.faq-list details[open] summary::after {
+    transform: rotate(45deg);
+}
+
+.faq-list details p {
+    font-size: 15px;
+}
+
+
+/* ==================================================
+   16. AUTHENTICATION PAGES
+================================================== */
+
+.auth-page {
+    background:
+        radial-gradient(700px 400px at 100% 0, #d9efe0, transparent 60%),
+        radial-gradient(500px 400px at 0 100%, #fff0c4, transparent 60%),
+        #f6fbf7;
+}
+
+.auth-wrap {
+    padding: 50px 18px 70px;
+}
+
+.auth-card {
+    border-radius: 28px;
+    padding: 42px;
+    box-shadow: var(--sh2);
+    border: 1px solid #fff;
+    position: relative;
+    overflow: hidden;
+    animation: fadeUp .6s both;
+}
+
+.auth-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 6px;
+    background: linear-gradient(90deg, var(--dark), var(--green), var(--gold));
+}
+
+.auth-logo {
+    width: 92px;
+    height: 92px;
+    filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .2));
+}
+
+.auth-card h1 {
+    font-size: 32px;
+    text-align: center;
+}
+
+.auth-card .kicker {
+    display: flex;
+    justify-content: center;
+}
+
+.auth-card > .muted {
+    text-align: center;
+}
+
+.auth-card form > label:not(.check) {
+    font-size: 13px;
+    margin: 18px 0 8px;
+}
+
+.auth-card input:not([type=checkbox]),
+.auth-card select,
+.auth-card textarea {
+    padding: 14px 16px;
+    font-size: 15px;
+    border-radius: 12px;
+    background: #f7faf8;
+    border: 1.5px solid #e1ebe3;
+}
+
+.auth-card input:focus,
+.auth-card select:focus,
+.auth-card textarea:focus {
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(20, 102, 58, .12);
+}
+
+.field-help {
+    font-size: 12px;
+}
+
+.check {
+    font-size: 13px;
+}
+
+.form-row {
+    font-size: 13px;
+}
+
+.form-message {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.show-pass {
+    font-size: 12px;
+}
+
+.auth-switch {
+    font-size: 14px;
+}
+
+.security-note {
+    font-size: 12px;
+}
+
+.notice {
+    font-size: 13px;
+    border-radius: 14px;
+    padding: 14px 16px;
+    background: #f1f8f3;
+    border: 1px solid #d7e9dc;
+    border-left: 5px solid var(--gold2);
+}
+
+.form-message.error:not(:empty) {
+    background: #fdecea;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.form-message.success:not(:empty) {
+    background: #e5f6ea;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   17. MODAL
+================================================== */
+
+.modal {
+    background: rgba(8, 43, 24, .6);
+    backdrop-filter: blur(6px);
+}
+
+.modal-box {
+    border-radius: 26px;
+    padding: 32px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .35);
+    animation: pop .3s both;
+}
+
+.modal-box h2 {
+    font-size: 28px;
+    margin: 12px 0 6px;
+}
+
+.modal-box label {
+    display: block;
+    font-size: 13px;
+    font-weight: 800;
+    margin: 14px 0 6px;
+}
+
+.modal-box textarea,
+.modal-box input {
+    padding: 12px 14px;
+    border: 1.5px solid #e1ebe3;
+    border-radius: 12px;
+    background: #f7faf8;
+    font-size: 14px;
+}
+
+.modal-box .pill {
+    position: static;
+    display: inline-block;
+}
+
+.modal-x {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--mint);
+    font-size: 22px;
+    top: 14px;
+    right: 14px;
+}
+
+.modal-emoji {
+    font-size: 72px;
+    text-align: center;
+    background: linear-gradient(135deg, var(--mint), #fff3cf);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.modal-img {
+    border-radius: 18px;
+    margin-bottom: 12px;
+    max-height: 260px;
+}
+
+
+/* ==================================================
+   18. ACCOUNT AND ADMIN DASHBOARD
+================================================== */
+
+.page-wrap {
+    background: transparent;
+}
+
+.acct {
+    background: var(--grad);
+    color: #fff;
+    padding: 26px 30px;
+    border-radius: 24px;
+    box-shadow: var(--sh2);
+    margin-bottom: 10px;
+}
+
+.acct h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.acct .muted {
+    color: #cfe4d5;
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+.acct .btn.outline {
+    background: transparent;
+    border-color: #ffffff88;
+    color: #fff;
+    min-height: 44px;
+}
+
+.acct .btn.outline:hover {
+    background: #fff;
+    color: var(--green);
+}
+
+.tabs {
+    background: #fff;
+    padding: 8px;
+    border-radius: 99px;
+    box-shadow: var(--sh1);
+    border: 1px solid var(--line);
+    display: inline-flex;
+}
+
+.tabs button {
+    border: 0;
+    font-size: 14px;
+    padding: 11px 22px;
+    transition: .2s;
+    background: transparent;
+}
+
+.tabs button:hover {
+    background: var(--mint);
+}
+
+.tabs .on {
+    background: var(--grad);
+    box-shadow: 0 6px 14px rgba(20, 102, 58, .3);
+}
+
+.stats {
+    gap: 18px;
+}
+
+.stat {
+    padding: 24px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: var(--sh1);
+    border: 1px solid var(--line);
+    border-top: 5px solid var(--gold);
+    transition: .25s;
+}
+
+.stat:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sh2);
+}
+
+.stat b {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    color: var(--dark);
+}
+
+.stat span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.tbl-wrap {
+    border-radius: 20px;
+    box-shadow: var(--sh1);
+    background: #fff;
+}
+
+table {
+    font-size: 14px;
+}
+
+th {
+    background: var(--mint);
+    font-size: 12px;
+    letter-spacing: .8px;
+    color: var(--dark);
+    padding: 14px 16px;
+}
+
+td {
+    padding: 14px 16px;
+}
+
+tr:hover td {
+    background: #fafdfb;
+}
+
+.mini {
+    font-size: 12px;
+    padding: 7px 14px;
+    transition: .2s;
+}
+
+.mini:hover {
+    background: var(--green);
+    color: #fff;
+}
+
+.mini.danger:hover {
+    background: #c0392b;
+    color: #fff;
+}
+
+.st {
+    font-size: 12px;
+    padding: 5px 12px;
+}
+
+.bar {
+    font-size: 14px;
+}
+
+.bar i {
+    height: 14px;
+    background: linear-gradient(90deg, var(--green), var(--gold));
+    transition: width .8s;
+}
+
+#adminRoot select {
+    padding: 11px 16px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    font-size: 14px;
+    background: #fff;
+    margin-top: 8px;
+}
+
+
+/* ==================================================
+   19. ANIMATIONS AND MOTION
+================================================== */
+
+.rv {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity .7s, transform .7s;
+}
+
+.rv.in {
+    opacity: 1;
+    transform: none;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes bob {
+    0%,
+    100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -12px;
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(46, 204, 113, .6);
+    }
+
+    100% {
+        box-shadow: 0 0 0 12px rgba(46, 204, 113, 0);
+    }
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(.94) translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* ==================================================
+   20. REDUCED MOTION
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .rv {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+/* ==================================================
+   21. RESPONSIVE DESIGN
+================================================== */
+
+@media (max-width: 900px) {
+    .features,
+    .stats-strip {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps article::after {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero-grid {
+        min-height: 0;
+    }
+
+    .hero-art {
+        height: 340px;
+    }
+
+    .hero-art::before {
+        width: 260px;
+        height: 260px;
+    }
+
+    .box-art {
+        transform: scale(1);
+    }
+
+    .quick {
+        margin-top: -20px;
+    }
+
+    .features,
+    .stats-strip {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .stat-tile b {
+        font-size: 34px;
+    }
+
+    .section-head h2 {
+        font-size: 30px;
+    }
+
+    .page-title {
+        font-size: 34px;
+    }
+
+    .auth-card {
+        padding: 30px 22px;
+    }
+
+    .about-panel {
+        padding: 30px 24px;
+    }
+
+    .tabs {
+        display: flex;
+        overflow-x: auto;
+        border-radius: 20px;
+    }
+
+    .acct {
+        padding: 22px;
+    }
+}
+
+
+/* ==================================================
+   22. FINAL OVERRIDES
+================================================== */
+
+.hero-grid {
+    padding-bottom: 100px;
+}
+
+.brand-logo,
+.auth-logo {
+    mix-blend-mode: multiply;
+    filter: none;
+}
+
+.footer .brand-logo {
+    mix-blend-mode: normal;
+    background: #fff;
+    border-radius: 12px;
+    padding: 3px;
+}
