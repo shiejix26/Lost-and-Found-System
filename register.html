@@ -5,6 +5,9 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Create Account | CvSU Lost & Found</title>
         <link rel="icon" href="logo.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="style.css">
         <link rel="stylesheet" href="extra.css">
         <script defer src="app.js"></script>
@@ -39,6 +42,7 @@
                     <small class="field-help">Only @cvsu.edu.ph addresses are accepted.</small>
                     <label for="campusId">Student / Personnel ID</label>
                     <input id="campusId" type="text" placeholder="Enter your university ID" required>
+                <small class="field-help">Exactly 9 digits. The first 4 are your enrollment year (example: 202411522).</small>
                     <label for="regPassword">Create Password</label>
                     <div class="password-wrap">
                         <input id="regPassword" type="password" placeholder="At least 8 characters" autocomplete="new-password" required>
